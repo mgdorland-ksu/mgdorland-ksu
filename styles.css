@@ -1,0 +1,375 @@
+
+/* General page styling */
+
+body {
+    font-size: 18px;
+    margin: 0;
+    background-color: darkslategray;
+    color: white;
+}
+
+.dark {
+    background-color: darkslategray;
+    color: white;
+}
+
+.w100 {
+    width: 100%;
+}
+
+.center {
+    text-align: center;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.hidden-content {
+    display: none;
+}
+
+.black-border {
+    border: solid 5px black;
+}
+
+.left-shadow {
+    box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.3);
+}
+
+/* Accessibility */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background: white;
+    color: black;
+    padding: 10px;
+    z-index: 2000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+:focus-visible {
+    outline: 3px solid #f0d36a;
+    outline-offset: 4px;
+}
+
+/* Navigation */
+
+nav {
+    min-height: 65px;
+}
+
+.navbar-brand,
+.nav-link {
+    color: white;
+}
+
+.navbar-brand:hover,
+.nav-link:hover {
+    color: lightgray;
+}
+
+.navbar-toggler {
+    border-color: white;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.selected {
+    background-color: darkgray;
+    border-radius: 5px;
+}
+
+.selected a {
+    color: black;
+}
+
+.selected a:hover {
+    color: black;
+}
+
+/* Main page */
+
+.maindiv {
+    min-height: 89vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-section {
+    position: relative;
+    width: 85%;
+    max-width: 1000px;
+    padding: 55px 20px 35px;
+    text-align: center;
+}
+
+.hero-section p {
+    margin: 15px auto;
+    max-width: 850px;
+}
+
+.decoration {
+    width: 65px;
+    height: 65px;
+    position: absolute;
+    top: 15px;
+    right: 5%;
+    animation: floating 3s ease-in-out infinite;
+}
+
+.content-section {
+    width: 85%;
+    max-width: 1000px;
+    padding: 30px 0;
+    border-top: 1px solid gray;
+}
+
+.content-section img {
+    max-height: 300px;
+    object-fit: cover;
+}
+
+.project-card {
+    height: 100%;
+    padding: 20px;
+    background-color: #405b59;
+    border: 1px solid #78918d;
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    font-size: 1.3rem;
+}
+
+/* Resume layout */
+
+.resume-page {
+    min-height: 100vh;
+}
+
+.resume-header {
+    text-align: center;
+    padding: 55px 15px;
+    background-color: #405b59;
+}
+
+.resume-header h1 {
+    font-weight: bold;
+}
+
+.resume-container {
+    max-width: 900px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+
+.resume-section {
+    margin-bottom: 30px;
+}
+
+.resume-section h2 {
+    border-bottom: 2px solid lightgray;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.resume-card {
+    background-color: #405b59;
+    padding: 22px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 5px solid lightgray;
+}
+
+.resume-card h3 {
+    font-size: 1.3rem;
+}
+
+.resume-card li {
+    margin-bottom: 7px;
+}
+
+.date-text {
+    color: #d0d0d0;
+    font-style: italic;
+}
+
+/* Contact layout */
+
+.contact-page {
+    min-height: 100vh;
+}
+
+.contact-header {
+    text-align: center;
+    padding: 45px 15px;
+    background-color: #405b59;
+}
+
+.contact-container {
+    max-width: 900px;
+    padding-top: 35px;
+    padding-bottom: 40px;
+}
+
+.contact-info,
+.contact-form-section,
+.fun-section {
+    background-color: #405b59;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+.contact-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #78918d;
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+}
+
+.contact-item h3 {
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+.contact-form-section .form-control {
+    background-color: #f5f5f5;
+}
+
+.contact-form-section label {
+    font-weight: bold;
+}
+
+/* Footer */
+
+.site-footer {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid gray;
+}
+
+/* Theme toggle */
+
+.light-mode {
+    background-color: #eeeeee;
+    color: #222222;
+}
+
+.light-mode .dark {
+    background-color: #eeeeee;
+    color: #222222;
+}
+
+.light-mode .resume-header,
+.light-mode .contact-header,
+.light-mode .resume-card,
+.light-mode .contact-info,
+.light-mode .contact-form-section,
+.light-mode .fun-section,
+.light-mode .project-card {
+    background-color: #d8e1df;
+    color: #222222;
+}
+
+.light-mode .navbar-brand,
+.light-mode .nav-link {
+    color: #222222;
+}
+
+.light-mode .selected {
+    background-color: #aabbb6;
+}
+
+.light-mode .selected a {
+    color: #222222;
+}
+
+.light-mode .date-text {
+    color: #444444;
+}
+
+/* CSS animations */
+
+.fade-in {
+    animation: appear 1s ease-out;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Respect reduced-motion accessibility settings */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Smaller screens */
+
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    .hero-section,
+    .content-section {
+        width: 92%;
+    }
+
+    .decoration {
+        width: 40px;
+        height: 40px;
+    }
+
+    .resume-header {
+        padding: 35px 15px;
+    }
+
+    .contact-container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
